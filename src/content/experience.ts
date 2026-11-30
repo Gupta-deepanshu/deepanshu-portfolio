@@ -4,7 +4,7 @@ export const experience: Role[] = [
   {
     company: 'Accenture',
     location: 'Gurugram',
-    title: 'Software Development Senior Analyst (Senior Frontend Engineer)',
+    title: 'Software Development Senior Analyst (Frontend Engineer)',
     start: 'Sep 2024',
     end: 'Present',
     engagements: [
