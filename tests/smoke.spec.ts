@@ -9,7 +9,7 @@ test.beforeEach(async ({ page }) => {
 test('home page shows name, role, experience and projects without waiting', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1, name: 'Deepanshu Gupta' })).toBeVisible();
-  await expect(page.getByText('Senior Frontend Engineer').first()).toBeVisible();
+  await expect(page.getByText('Frontend Engineer').first()).toBeVisible();
   await expect(page.locator('#experience')).toContainText('Accenture');
   await expect(page.locator('#projects')).toContainText('Formsmith');
 });

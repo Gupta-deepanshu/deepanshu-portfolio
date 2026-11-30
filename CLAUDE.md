@@ -1,6 +1,6 @@
 # Deepanshu Gupta — Portfolio
 
-Personal portfolio for a Senior Frontend Engineer applying to SDE 2 frontend roles at product companies.
+Personal portfolio for a Frontend Engineer applying to SDE 2 frontend roles at product companies.
 Dark, cinematic, scroll-driven "studio" feel (inspired by alche.studio, brandappart.com, 109ichiki.com — take the feel, never their assets, text or code) **and** fast, accessible, recruiter-readable in 30 s, with code the owner can explain in interviews.
 
 ## Commands

@@ -3,7 +3,7 @@ import type { Site } from './types';
 export const site: Site = {
   name: 'Deepanshu Gupta',
   shortName: 'Deepanshu',
-  role: 'Senior Frontend Engineer',
+  role: 'Frontend Engineer',
   location: 'Gurugram, India',
   intro: 'I build fast, accessible interfaces for products people use every day.',
   summary: [
@@ -24,8 +24,8 @@ export const site: Site = {
   },
   url: 'https://deepanshu-portfolio-pied.vercel.app',
   seo: {
-    title: 'Deepanshu Gupta: Senior Frontend Engineer',
+    title: 'Deepanshu Gupta: Frontend Engineer',
     description:
-      'Senior Frontend Engineer in Gurugram building fast, accessible React, Next.js and TypeScript interfaces for Fortune 50 and global enterprise clients.',
+      'Frontend Engineer in Gurugram building fast, accessible React, Next.js and TypeScript interfaces for Fortune 50 and global enterprise clients.',
   },
 };
