@@ -22,12 +22,16 @@ test('every project page loads', async ({ page }) => {
   }
 });
 
-test('unknown project shows the not-found page', async ({ page }) => {
-  // With Partial Prerendering the static shell streams before notFound() runs, so
-  // the HTTP status can be 200; Next marks the page noindex and renders not-found.
-  await page.goto('/projects/does-not-exist');
+test('unknown project shows the not-found page with a 404 status', async ({ page, consoleErrors }) => {
+  // next.config rewrites unknown slugs to the static 404 page (no function runs), so the
+  // status is a real 404 rather than PPR's streamed 200.
+  const res = await page.goto('/projects/does-not-exist');
+  expect(res?.status()).toBe(404);
   await expect(page.getByRole('heading', { name: 'This reel is blank.' })).toBeVisible();
   await expect(page.locator('meta[name="robots"][content*="noindex"]')).toHaveCount(1);
+  // Chromium logs the 404 document itself as a console error; that one is expected.
+  const expected = 'Failed to load resource: the server responded with a status of 404 (Not Found)';
+  consoleErrors.splice(0, consoleErrors.length, ...consoleErrors.filter((e) => e !== expected));
 });
 
 test('no link anywhere points at the PLACEHOLDER sentinel', async ({ page }) => {
